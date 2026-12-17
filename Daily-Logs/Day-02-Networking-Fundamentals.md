@@ -58,7 +58,7 @@
 
 ## 🧪 Practical Learning
 
-Planned exercises:
+**Status: planned — command-output evidence has not yet been added.** The following are next hands-on checks, not completed practical tasks:
 
 * Inspect network interfaces.
 * View routing information.
