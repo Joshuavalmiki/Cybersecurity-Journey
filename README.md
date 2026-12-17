@@ -9,8 +9,8 @@ This repository is a learning journal—not a claim of expertise. Notes and prog
 ## 🎯 Current Roadmap
 
 - ✅ TryHackMe **Pre Security** — completed
-- 🟡 TryHackMe **Cyber Security 101** — 29% at the last screenshot shared (25 Oct 2026)
-- ⏭️ TryHackMe **SOC Level 1** — 1% at the last screenshot shared (25 Oct 2026)
+- 🟡 TryHackMe **Cyber Security 101** — 33% in the latest screenshot shared (18 Dec 2026)
+- ⏭️ TryHackMe **SOC Level 1** — not started yet (confirmed 18 Dec 2026)
 
 Progress percentages can change as I complete more rooms.
 
